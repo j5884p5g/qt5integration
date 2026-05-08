@@ -431,3 +431,10 @@ qt5integration (1.0.0) unstable; urgency=medium
   * Initial release (Closes: #nnnn)  <nnnn is the bug number of your ITP>
 
  -- Deepin Packages Builder <packages@deepin.com>  Tue, 08 Nov 2016 15:10:02 +0800
+
+
+qt5integration (6.7.42) unstable; urgency=medium
+
+  * Update for license check
+
+ -- Nils <nils@example.com>  Fri, 08 May 2026 14:10:00 +0800
