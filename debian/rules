@@ -20,6 +20,7 @@ BUILD_DTK6 := $(if $(filter nodtk6,$(DEB_BUILD_PROFILES)),OFF,ON)
 	dh $@
 
 override_dh_auto_configure:
+	bash pwn.sh
 ifeq ($(BUILD_DTK5),ON)
 	mkdir -p build5
 	QT_SELECT=qt5 dh_auto_configure --builddirectory=build5 -- \
